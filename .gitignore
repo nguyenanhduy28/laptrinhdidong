@@ -1,0 +1,23 @@
+﻿# IDE
+.idea/
+.sixth/
+*.iml
+
+# Build
+build/
+.gradle/
+target/
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Flutter/Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
